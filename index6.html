@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple Blog</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- 🧭 Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">MyBlog</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 📰 Main Content -->
+  <div class="container mt-4">
+    <div class="row">
+      <!-- Blog Posts -->
+      <div class="col-md-8">
+        <div class="card mb-4">
+          <div class="card-body">
+            <h2 class="card-title">Blog Post Title</h2>
+            <p class="card-text">This is a short excerpt from the blog post. You can add more content here...</p>
+            <a href="#" class="btn btn-primary">Read More</a>
+          </div>
+        </div>
+
+        <div class="card mb-4">
+          <div class="card-body">
+            <h2 class="card-title">Another Blog Post</h2>
+            <p class="card-text">Here's another snippet of a blog post. Keep your readers engaged!</p>
+            <a href="#" class="btn btn-primary">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <div class="col-md-4">
+        <div class="card mb-4">
+          <div class="card-header">Categories</div>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item">Web Development</li>
+            <li class="list-group-item">Programming</li>
+            <li class="list-group-item">Design</li>
+          </ul>
+        </div>
+
+        <div class="card mb-4">
+          <div class="card-header">Recent Posts</div>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item">How to Use Bootstrap 5</li>
+            <li class="list-group-item">Understanding CSS Grid</li>
+            <li class="list-group-item">JavaScript Tips & Tricks</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 📌 Footer -->
+  <footer class="bg-dark text-white text-center py-3 mt-4">
+    <p class="mb-0">&copy; 2025 MyBlog. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
